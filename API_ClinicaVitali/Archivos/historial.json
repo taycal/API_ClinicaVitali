@@ -1,0 +1,18 @@
+[
+  {
+    "Id": "his-001",
+    "IdPaciente": "pac-001",
+    "IdMedico": "med-001",
+    "Diagnostico": "Hipertensión arterial leve",
+    "Tratamiento": "Losartan 50mg una vez al día. Control en 30 días.",
+    "FechaConsulta": "2025-03-15"
+  },
+  {
+    "Id": "his-002",
+    "IdPaciente": "pac-002",
+    "IdMedico": "med-002",
+    "Diagnostico": "Infección respiratoria superior",
+    "Tratamiento": "Amoxicilina 500mg cada 8 horas por 7 días. Reposo.",
+    "FechaConsulta": "2025-03-20"
+  }
+]

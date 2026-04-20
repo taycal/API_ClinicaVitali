@@ -1,0 +1,22 @@
+[
+  {
+    "Id": "med-001",
+    "Nombre": "Dr. Andrés Vargas Solano",
+    "CedulaProfesional": "MED-12345",
+    "Especialidad": "Medicina General",
+    "Telefono": "2222-3333",
+    "Correo": "a.vargas@clinicavitali.cr",
+    "HorarioConsulta": "Lunes a Viernes 8:00 - 17:00",
+    "Estado": "Activo"
+  },
+  {
+    "Id": "med-002",
+    "Nombre": "Dra. Laura Jiménez Castro",
+    "CedulaProfesional": "MED-67890",
+    "Especialidad": "Pediatría",
+    "Telefono": "2222-4444",
+    "Correo": "l.jimenez@clinicavitali.cr",
+    "HorarioConsulta": "Lunes, Miércoles y Viernes 9:00 - 15:00",
+    "Estado": "Activo"
+  }
+]

@@ -1,0 +1,20 @@
+[
+  {
+    "Id": "cit-002",
+    "IdPaciente": "pac-003",
+    "IdMedico": "med-003",
+    "Fecha": "2025-04-30",
+    "Hora": "10:30",
+    "Especialidad": "Pediatr\u00EDa",
+    "Estado": "Pendiente"
+  },
+  {
+    "Id": "dc693e56-878d-4978-8d1d-bab3a7e84368",
+    "IdPaciente": "pac-003",
+    "IdMedico": "med-003",
+    "Fecha": "2025-04-30",
+    "Hora": "10:30",
+    "Especialidad": "Pediatr\u00EDa",
+    "Estado": "Pendiente"
+  }
+]

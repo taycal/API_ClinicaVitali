@@ -1,0 +1,26 @@
+[
+  {
+    "Id": "pac-001",
+    "Nombre": "María Fernández López",
+    "Cedula": "1-1234-5678",
+    "FechaNacimiento": "1990-05-15",
+    "Genero": "Femenino",
+    "Direccion": "San José, Escazú, Residencial Los Pinos",
+    "Telefono": "8888-1111",
+    "Correo": "maria.fernandez@email.com",
+    "EstadoClinico": "Estable",
+    "FechaRegistro": "2025-01-10"
+  },
+  {
+    "Id": "pac-002",
+    "Nombre": "Carlos Rodríguez Mora",
+    "Cedula": "2-9876-5432",
+    "FechaNacimiento": "1978-11-22",
+    "Genero": "Masculino",
+    "Direccion": "Heredia, San Pablo, Calle Real 45",
+    "Telefono": "7777-2222",
+    "Correo": "carlos.rodriguez@email.com",
+    "EstadoClinico": "En tratamiento",
+    "FechaRegistro": "2025-02-03"
+  }
+]
